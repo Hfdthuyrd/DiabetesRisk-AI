@@ -1,0 +1,123 @@
+{
+  "common": {
+    "appName": "Diabetes Risk Assessment",
+    "welcome": "Welcome",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "phone": "Phone",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "download": "Download",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "changeLanguage": "Change Language"
+  },
+  "nav": {
+    "home": "Home",
+    "assessment": "Risk Assessment",
+    "dashboard": "Dashboard",
+    "chatbot": "AI Assistant",
+    "results": "Results",
+    "profile": "Profile",
+    "admin": "Admin Panel"
+  },
+  "home": {
+    "hero": {
+      "title": "Discover Your Diabetes Risk",
+      "subtitle": "Advanced AI-powered risk assessment with personalized medical support",
+      "cta": "Start Risk Assessment"
+    },
+    "about": {
+      "title": "About Diabetes Type 2",
+      "description": "Type 2 Diabetes is a chronic condition affecting how your body metabolizes sugar. Early detection and lifestyle changes can significantly reduce your risk."
+    },
+    "features": {
+      "title": "Our Features",
+      "aiPrediction": "AI-Powered Prediction",
+      "aiPredictionDesc": "Advanced machine learning model for accurate risk assessment",
+      "personalizedReport": "Personalized Reports",
+      "personalizedReportDesc": "Detailed PDF reports with customized recommendations",
+      "chatbot": "AI Medical Assistant",
+      "chatbotDesc": "24/7 intelligent chatbot for health questions and guidance",
+      "tracking": "Progress Tracking",
+      "trackingDesc": "Monitor your health improvements over time with analytics"
+    }
+  },
+  "assessment": {
+    "title": "Diabetes Risk Assessment Form",
+    "subtitle": "Please provide accurate information for better results",
+    "sections": {
+      "demographic": "Personal Information",
+      "physical": "Physical Measurements",
+      "lifestyle": "Lifestyle & Habits",
+      "medical": "Medical History"
+    },
+    "fields": {
+      "age": "Age",
+      "gender": "Gender",
+      "height": "Height (cm)",
+      "weight": "Weight (kg)",
+      "waist": "Waist Circumference (cm)",
+      "physicalActivity": "Physical Activity Level",
+      "sleepHours": "Sleep Hours per Day",
+      "familyHistory": "Family History of Diabetes",
+      "smoking": "Smoking Status"
+    },
+    "options": {
+      "male": "Male",
+      "female": "Female",
+      "none": "None",
+      "light": "Light",
+      "moderate": "Moderate",
+      "active": "Active",
+      "yes": "Yes",
+      "no": "No",
+      "never": "Never",
+      "former": "Former",
+      "current": "Current"
+    }
+  },
+  "result": {
+    "title": "Your Risk Assessment Result",
+    "riskCategory": "Risk Category",
+    "riskScore": "Risk Score",
+    "downloadPDF": "Download PDF Report",
+    "talkToAI": "Talk to AI Assistant",
+    "recommendations": "Personalized Recommendations",
+    "categories": {
+      "lowRisk": "Low Risk",
+      "mediumRisk": "Medium Risk",
+      "highRisk": "High Risk",
+      "veryHighRisk": "Very High Risk"
+    }
+  },
+  "dashboard": {
+    "title": "My Dashboard",
+    "overview": "Overview",
+    "totalAssessments": "Total Assessments",
+    "latestRisk": "Latest Risk Level",
+    "progress": "Progress Over Time"
+  },
+  "chatbot": {
+    "title": "AI Medical Assistant",
+    "subtitle": "Ask questions about diabetes prevention",
+    "placeholder": "Type your question here...",
+    "send": "Send"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "users": "Users",
+    "analytics": "Analytics",
+    "totalUsers": "Total Users",
+    "totalAssessments": "Total Assessments"
+  }
+}
